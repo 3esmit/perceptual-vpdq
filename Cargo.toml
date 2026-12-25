@@ -1,0 +1,12 @@
+[package]
+name = "perceptual-vpdq"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.90"
+description = "Video PDQ in Rust with per-second image hashes for locating matching video segments."
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/3esmit/perceptual-vpdq"
+
+[dependencies]
+perceptual-core = { git = "https://github.com/3esmit/perceptual-core.git", rev = "995938f8dbbf4dccb1b945a9b8704f1573a644f1" }
+perceptual-pdq = { git = "https://github.com/3esmit/perceptual-pdq.git", rev = "568c48922a94c126152c7788b0c6660423091b1f" }
