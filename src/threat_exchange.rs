@@ -1,5 +1,5 @@
 //! Single-orientation VPDQ as in ThreatExchange 6f96957.
-//! Adapted from perceptual-pdq 568c489 (AGPL-3.0-or-later). Its public
+//! Adapted from pdq 568c489 (AGPL-3.0-or-later). Its public
 //! dihedral API uses different luminance and filtering rules.
 use crate::Rgb;
 use perceptual_core::pixels::pack_hex;

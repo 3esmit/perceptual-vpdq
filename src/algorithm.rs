@@ -1,6 +1,5 @@
 //! Video PDQ fingerprints for RGB frames sampled once per second.
 use crate::Rgb;
-use perceptual_pdq as pdq;
 
 pub fn hash(frames: &[Rgb<'_>]) -> Result<Vec<(String, Vec<String>)>, &'static str> {
     // Frame offsets used for matching must include low-quality seconds.
