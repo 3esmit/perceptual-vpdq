@@ -4,7 +4,12 @@ Version 0.1.0
 
 Video PDQ in Rust with per-second image hashes for locating matching video segments.
 
-[**Benchmark results**](#performance) · **1.65× to 7.92× speedup** over the reference across 8 benchmark cases. Rust used **39.51% to 87.38% less time** per call. All 8 outputs matched their respective references.
+| API | Reference | Median time saved | Speedup range | Rust faster | Exact matches |
+| --- | --- | ---: | ---: | ---: | ---: |
+| `hash` | pdqhash 0.2.9 | **77.05%** | 3.59×–7.92× | 4/4 | 4/4 |
+| `hash_threat_exchange` | ThreatExchange | **64.18%** | 1.65×–4.04× | 4/4 | 4/4 |
+
+Each case counts equally in the median. [See per-input timings and resource use](#performance).
 
 ## Usage
 
@@ -32,7 +37,7 @@ Use `hash` for eight pdqhash 0.2.9 orientations per second. Use `hash_threat_exc
 
 ## Performance
 
-Times are medians per call. **Time vs. reference** shows the percentage of time saved or added. **Speedup** is reference time divided by Rust time. Values above 1× favor Rust.
+Times are medians per call. Time saved is the difference between the reference and Rust times divided by the reference time. Speedup is the reference time divided by the Rust time. Values above 1× favor Rust.
 
 ### `hash` vs. pdqhash 0.2.9
 
